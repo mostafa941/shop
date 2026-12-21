@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "863545282931",
+    "project_id": "shop-87c59",
+    "storage_bucket": "shop-87c59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:863545282931:android:bfa01f0defb2653a76f506",
+        "android_client_info": {
+          "package_name": "com.example.flutter_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkgewfFxXCYTM_fjIw3bThOahAsdlz3kI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
